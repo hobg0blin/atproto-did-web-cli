@@ -1,5 +1,5 @@
 # atproto-did-web-cli
-
+### This is vibe-coded and I haven't tested it extensively or really at all. Use at your own risk.
 Command-line tool for creating did:web-based accounts on self-hosted ATProto PDS (Personal Data Server).
 
 ## Quick Start
