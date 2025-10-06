@@ -1,0 +1,47 @@
+{
+  "name": "atproto-did-web-cli",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "CLI tool for creating did:web-based ATProto accounts",
+  "keywords": [
+    "atproto",
+    "did",
+    "did:web",
+    "bluesky",
+    "pds",
+    "cli"
+  ],
+  "author": "",
+  "license": "MIT",
+  "bin": {
+    "atproto-did-web": "./dist/cli/index.js"
+  },
+  "files": [
+    "dist",
+    "CLI.md",
+    "QUICKSTART.md",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "dev": "tsx cli/index.ts",
+    "prepublishOnly": "npm run build"
+  },
+  "dependencies": {
+    "@atproto/api": "^0.13.18",
+    "@atproto/crypto": "^0.4.2",
+    "@inquirer/prompts": "^7.8.6",
+    "chalk": "^5.6.2",
+    "commander": "^14.0.1",
+    "uint8arrays": "^5.1.0",
+    "undici": "^7.16.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.1",
+    "tsx": "^4.20.6",
+    "typescript": "~5.6.2"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
