@@ -1,5 +1,5 @@
 # atproto-did-web-cli
-### This is vibe-coded and I haven't tested it extensively or really at all. Use at your own risk.
+### This is vibe-coded and I haven't tested it extensively or really at all. Use at your own risk. Original credit to [https://atproto-did-web.lukeacl.com](https://atproto-did-web.lukeacl.com)
 Command-line tool for creating did:web-based accounts on self-hosted ATProto PDS (Personal Data Server).
 
 ## Quick Start
@@ -53,7 +53,7 @@ atproto-did-web activate            # Activate account
 
 ## Web Version
 
-Prefer a graphical interface? Check out the web version at [https://atproto-did-web.lukeacl.com](https://atproto-did-web.lukeacl.com)
+Prefer a graphical interface? Check out the web version that I copied into this tool at [https://atproto-did-web.lukeacl.com](https://atproto-did-web.lukeacl.com)
 
 ## License
 
